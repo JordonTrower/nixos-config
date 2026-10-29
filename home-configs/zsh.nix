@@ -23,12 +23,10 @@
     };
     profileExtra = ''
       ZSH_TMUX_AUTOSTART=true
+      export UV_PYTHON="/run/current-system/sw/bin/python"
       # Set yazi default editor to nvim
       export EDITOR=="nvim"
       export PATH="$HOME/.cargo/bin:$PATH"
-      if [ "$(tty)" = "/dev/tty1" ]; then
-          exec start-hyprland
-      fi
     '';
   };
 }

@@ -8,6 +8,18 @@
 {
   hardware.graphics.extraPackages = with pkgs; [ rocmPackages.clr.icd ];
 
+  environment.systemPackages = with pkgs; [
+    clinfo
+    rocmPackages.rocm-smi
+    rocmPackages.rocminfo
+    rocmPackages.llvm.clang
+    rocmPackages.llvm.llvm
+    rocmPackages.hipblas
+    rocmPackages.rocm-comgr
+    rocmPackages.rocm-cmake
+
+  ];
+
   services.xserver.videoDrivers = [ "amdgpu" ];
 
   hardware.amdgpu.opencl.enable = true;
@@ -19,6 +31,10 @@
           rocblas
           hipblas
           clr
+          llvm.llvm
+          llvm.clang
+          rocm-device-libs
+
         ];
       };
     in

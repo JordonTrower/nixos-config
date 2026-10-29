@@ -116,6 +116,7 @@
             ./nfs.nix
             ./llama-cpp.nix
             ./packages/amd.nix
+            ./packages/amd-shell.nix
 
             home-manager.nixosModules.home-manager
             {

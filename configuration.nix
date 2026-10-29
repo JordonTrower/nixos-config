@@ -48,7 +48,18 @@
 
   };
 
-  services.getty.autologinUser = "josp";
+  services.greetd = {
+    enable = true;
+    settings = {
+      initial_session = {
+        command = "start-hyprland";
+        user = "josp";
+      };
+    };
+  };
+
+  programs.regreet.enable = true;
+
   nix.optimise.automatic = true;
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.josp = {

@@ -17,6 +17,8 @@
     git
     ripgrep
     godot
+    uv
+    python3
     #languages
     asdf-vm
     rustc
@@ -44,4 +46,5 @@
     # New LSP servers
     bash-language-server
   ];
+  programs.nix-ld.enable = true;
 }
