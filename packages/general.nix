@@ -63,7 +63,7 @@
 
     #zsh stuff
     fzf
-    thefuck
+    pay-respects
     zoxide
     rbw
   ];

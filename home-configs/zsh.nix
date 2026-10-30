@@ -27,7 +27,6 @@
         "rust"
         "ssh"
         "ssh-agent"
-        "thefuck"
         "zoxide"
         "zsh-autosuggestions"
         "zsh-syntax-highlighting"
