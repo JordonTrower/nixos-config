@@ -1,9 +1,6 @@
 {
-  config,
   lib,
   pkgs,
-  caelestia-shell,
-  caelestia-cli,
   ...
 }:
 
@@ -11,6 +8,7 @@
   imports = [
     ./packages/development.nix
     ./packages/general.nix
+    ./packages/shared.nix
   ];
 
   boot.loader.systemd-boot.enable = true;
@@ -126,6 +124,7 @@
   nix.gc = {
     automatic = true;
     dates = "weekly";
+    options = "--delete-older-than 14d";
   };
   services.fstrim.enable = true;
 

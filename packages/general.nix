@@ -28,10 +28,6 @@
   programs.steam.enable = true;
   environment.systemPackages = with pkgs; [
     discord
-    lshw
-    unzip
-    p7zip
-    yazi
     bitwarden-desktop
     floorp-bin
     firefox
@@ -42,7 +38,6 @@
     spotify
     pavucontrol
     fuzzel
-    localsend
     ventoy-full
     #games
     wine
@@ -58,14 +53,6 @@
     kdePackages.dolphin
     kdePackages.kcalc
 
-    clinfo
-    openssl
-
-    #zsh stuff
-    fzf
-    pay-respects
-    zoxide
-    rbw
   ];
 
 }

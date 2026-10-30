@@ -36,4 +36,5 @@ with pkgs;
 
   # Shell
   zsh
+  tmux
 ]

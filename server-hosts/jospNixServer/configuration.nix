@@ -26,6 +26,7 @@
   # System packages
   environment.systemPackages = with pkgs; [
     (import ./server-packages.nix { inherit pkgs; })
+    (import ../../packages/shared.nix)
     docker
     docker-compose
   ];
