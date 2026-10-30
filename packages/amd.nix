@@ -17,6 +17,11 @@
     rocmPackages.hipblas
     rocmPackages.rocm-comgr
     rocmPackages.rocm-cmake
+    rocmPackages.rocm-runtime
+    cmake
+    rocmPackages.hipblas
+    rocmPackages.hipcc
+    rocmPackages.hipblas-common
 
   ];
 
@@ -30,6 +35,8 @@
         paths = with pkgs.rocmPackages; [
           rocblas
           hipblas
+          hipblas-common
+          hipcc
           clr
           llvm.llvm
           llvm.clang

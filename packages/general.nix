@@ -60,6 +60,12 @@
 
     clinfo
     openssl
+
+    #zsh stuff
+    fzf
+    thefuck
+    zoxide
+    rbw
   ];
 
 }

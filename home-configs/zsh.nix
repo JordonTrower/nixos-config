@@ -11,6 +11,7 @@
       nrs = "sudo nixos-rebuild switch --flake ~/configs/nixos-config/";
       nrsu = "sudo nixos-rebuild switch --flake ~/configs/nixos-config/ --upgrade";
       nfu = "sudo nix flake update --flake ~/configs/nixos-config/";
+      dcpr = "docker compose up -d --pull always";
     };
     oh-my-zsh = {
       enable = true;
@@ -18,6 +19,19 @@
         "tmux"
         "sudo"
         "docker"
+        "docker-compose"
+        "fzf"
+        "gitfast"
+        "nvm"
+        "npm"
+        "rust"
+        "ssh"
+        "ssh-agent"
+        "thefuck"
+        "zoxide"
+        "zsh-autosuggestions"
+        "zsh-syntax-highlighting"
+        "rbw"
 
       ];
     };

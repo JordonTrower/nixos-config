@@ -13,6 +13,7 @@
     ./home-configs/yazi.nix
     ./home-configs/git.nix
     ./home-configs/gtk.nix
+    ./home-configs/tmux.nix
   ];
 
   home.username = "josp";

@@ -55,10 +55,12 @@
         command = "start-hyprland";
         user = "josp";
       };
+      default_session = {
+        user = "josp";
+        command = lib.getExe' pkgs.tuigreet "tuigreet"; # you may pass `--config` here
+      };
     };
   };
-
-  programs.regreet.enable = true;
 
   nix.optimise.automatic = true;
   # Define a user account. Don't forget to set a password with ‘passwd’.

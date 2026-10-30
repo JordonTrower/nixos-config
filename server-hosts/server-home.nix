@@ -8,6 +8,7 @@
     ../home-configs/ghostty.nix
     ../home-configs/yazi.nix
     ../home-configs/zsh.nix
+    ../home-configs/tmux.nix
     ../home-configs/git.nix
   ];
 
