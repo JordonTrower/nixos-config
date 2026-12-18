@@ -53,6 +53,8 @@
     kdePackages.dolphin
     kdePackages.kcalc
 
+    appimage-run
+
   ];
 
 }
