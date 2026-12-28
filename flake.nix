@@ -34,10 +34,8 @@
       system = "x86_64-linux";
       # Get list of server directories
       serverDirs = lib.attrNames (builtins.readDir ./server-hosts);
-      # Filter to only include directories that start with "jospNix"
-      serverHosts = lib.filter (name: lib.hasPrefix "jospNix" name) serverDirs;
       # Create nixosConfigurations for each server
-      serverConfigs = lib.genAttrs serverHosts (
+      serverConfigs = lib.genAttrs serverDirs (
         name:
         lib.nixosSystem {
           inherit system;
@@ -76,7 +74,6 @@
             ./nvidia-config.nix
             ./noctalia.nix
             ./smb.nix
-            ./nfs-configs/josp.nix
 
             home-manager.nixosModules.home-manager
             {
