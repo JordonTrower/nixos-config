@@ -2,7 +2,7 @@
 {
   boot.supportedFilesystems = [ "nfs" ];
   fileSystems = {
-    "/mnt/mnemosyne-josp" = {
+    "/mnt/mnemosyne/josp" = {
       device = "192.168.199.25:/mnt/Mnemosyne/josp";
       fsType = "nfs";
       options = [

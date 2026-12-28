@@ -44,6 +44,9 @@
           modules = [
             { networking.hostName = name; }
             (./server-hosts + "/${name}/configuration.nix")
+            ./server-hosts/server-base.nix
+            ./server-hosts/server-packages.nix
+            ./packages/shared.nix
             home-manager.nixosModules.home-manager
             {
               home-manager = {
