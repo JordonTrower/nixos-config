@@ -1,19 +1,22 @@
 # Server-related packages for tools like nvim, wget, curl, etc
-{ pkgs, ... }:
-with pkgs;
-[
-  neovim
-  ripgrep
-  fd
-  tree
+{ pkgs, ... }: {
+  imports = [
+    ../packages/development.nix
+  ];
+  environment.systemPackages = with pkgs; [
+    neovim
+    ripgrep
+    fd
+    tree
 
-  wget
-  curl
+    wget
+    curl
 
-  btop
+    btop
 
-  git
+    git
 
-  yazi
+    yazi
 
-]
+  ];
+}

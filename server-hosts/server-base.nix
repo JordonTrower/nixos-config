@@ -10,6 +10,8 @@
     packages = with pkgs; [ tree ];
   };
 
+  boot.loader.systemd-boot.enable = true;
+
   # Basic server configuration
   users.users.josp.shell = pkgs.zsh;
   programs.zsh.enable = true;

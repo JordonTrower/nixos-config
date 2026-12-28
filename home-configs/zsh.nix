@@ -10,7 +10,7 @@
       nfu = "sudo nix flake update --flake ~/configs/nixos-config/";
       dcpr = "docker compose up -d --pull always";
     };
-    autosuggestions.enable = true;
+    autosuggestion.enable = true;
     syntaxHighlighting.enable = true;
     oh-my-zsh = {
       enable = true;
