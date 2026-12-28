@@ -1,7 +1,4 @@
 {
-  config,
-  lib,
-  pkgs,
   ...
 }:
 {
@@ -13,6 +10,8 @@
       nfu = "sudo nix flake update --flake ~/configs/nixos-config/";
       dcpr = "docker compose up -d --pull always";
     };
+    enableAutosuggestions = true;
+    enableSyntaxHighlighting = true;
     oh-my-zsh = {
       enable = true;
       plugins = [
@@ -28,8 +27,6 @@
         "ssh"
         "ssh-agent"
         "zoxide"
-        "zsh-autosuggestions"
-        "zsh-syntax-highlighting"
         "rbw"
 
       ];

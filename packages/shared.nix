@@ -12,6 +12,8 @@
     localsend
 
     openssl
+    dust
+    bat
 
     #zsh stuff
     zsh

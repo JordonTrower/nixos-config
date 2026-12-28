@@ -36,9 +36,6 @@
     ".config/nvim" = {
       source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/configs/nvim-config";
     };
-    ".qwen" = {
-      source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/configs/qwen";
-    };
     ".config/caelestia" = {
       source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/configs/caelestia";
     };

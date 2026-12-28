@@ -72,7 +72,7 @@
             ./nvidia-config.nix
             ./noctalia.nix
             ./smb.nix
-            ./nfs.nix
+            ./nfs-configs/josp.nix
 
             home-manager.nixosModules.home-manager
             {
@@ -100,7 +100,7 @@
             ./hardware-configs/desktop.nix
             ./noctalia.nix
             ./smb.nix
-            ./nfs.nix
+            ./nfs-configs/josp.nix
             ./llama-cpp.nix
             ./packages/amd.nix
 

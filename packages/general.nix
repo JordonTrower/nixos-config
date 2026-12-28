@@ -48,6 +48,7 @@
     vintagestory
     prismlauncher
     xivlauncher
+    mudlet
 
     kdePackages.kdenlive
     kdePackages.dolphin
