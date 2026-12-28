@@ -46,6 +46,7 @@
             (./server-hosts + "/${name}/configuration.nix")
             ./server-hosts/server-base.nix
             ./server-hosts/server-packages.nix
+            ./hardware-configs/server.nix
             ./packages/shared.nix
             home-manager.nixosModules.home-manager
             {
