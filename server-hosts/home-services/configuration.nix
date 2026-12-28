@@ -1,5 +1,9 @@
 { pkgs, ... }: {
 
+  imports = [
+    ../../nfs-configs/plex.nix
+  ];
+
   environment.systemPackages = with pkgs; [
     home-assistant-cli
     esphome
@@ -25,13 +29,14 @@
     enable = true;
     database.type = "postgres";
     lfs.enable = true;
+    repositoryRoot = "/mnt/mnemosyne/media/forgejo/repositories";
     settings = {
       server = {
         DOMAIN = "git.internal";
         ROOT_URL = "https://git.internal/";
         SSH_PORT = 22;
       };
-      service.DISABLE_REGISTRATION = true;
+      service.DISABLE_REGISTRATION = false;
       actions = {
         ENABLED = true;
         DEFAULT_ACTIONS_URL = "github";

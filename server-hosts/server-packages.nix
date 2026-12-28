@@ -1,7 +1,7 @@
 # Server-related packages for tools like nvim, wget, curl, etc
 { pkgs, ... }: {
   imports = [
-    ../packages/development.nix
+    ../packages/base-development.nix
   ];
   environment.systemPackages = with pkgs; [
     neovim
