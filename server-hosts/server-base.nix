@@ -16,7 +16,6 @@
 
   # Networking
   networking.networkmanager.enable = true;
-  networking.firewall.enable = false;
 
   # Timezone
   time.timeZone = "America/Detroit";
@@ -35,12 +34,11 @@
 
   # Logging
   services.logrotate.enable = true;
-  services.journalctl.enable = true;
 
   # Fail2ban for SSH protection
+  networking.firewall.enable = true;
   services.fail2ban = {
     enable = true;
-    logPath = "/var/log/auth.log";
   };
 
   services.qemuGuest.enable = true;
@@ -48,5 +46,5 @@
   services.openssh.enable = true;
   # programs.ssh.startAgent = true;
   # State version
-  system.stateVersion = "25.11";
+  system.stateVersion = "26.11";
 }
